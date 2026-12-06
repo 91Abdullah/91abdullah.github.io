@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450" role="img">
+<defs><radialGradient id="disc" cx=".63" cy=".44"><stop stop-color="#285c68"/><stop offset=".76" stop-color="#1a3b50"/><stop offset="1" stop-color="#10283e"/></radialGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="#89b1c2" stroke-opacity=".15"/></pattern><clipPath id="clip"><circle cx="300" cy="225" r="172"/></clipPath></defs>
+<rect width="600" height="450" fill="#10233b"/><rect width="600" height="450" fill="url(#grid)"/>
+<g fill="none" stroke="#46677a"><path d="M34 58V34h24m484 0h24v24M34 392v24h24m484 0h24v-24"/><circle cx="300" cy="225" r="192" stroke-dasharray="3 8"/><circle cx="300" cy="225" r="180"/></g>
+<circle cx="300" cy="225" r="172" fill="url(#disc)" stroke="#729aa7"/>
+<g clip-path="url(#clip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#617f91" stroke-width="1" opacity=".55"><circle cx="300" cy="225" r="128"/><circle cx="300" cy="225" r="86"/><path d="M125 225h350M300 50v350"/></g>
+<g stroke="#a1e3d6" stroke-width="3.1"><path d="M356 223C330 207 318 199 300 173S274 131 234 116 188 87 174 70M355 221C380 206 392 181 409 163S438 132 462 118M355 224C330 240 305 257 284 285S233 328 202 335 169 353 150 380M356 225C376 240 384 270 403 294S430 314 443 348"/></g>
+<g stroke="#6fbcba" stroke-width="1.75"><path d="M305 181q-28 3-49-12t-55-12l-31 7M271 143q-5-15-4-32t-16-43M235 117q-22 1-37-1l-30-13M391 185q-6-19 0-34l5-27M409 162q21-1 34 5l30-2M429 145q3-18 14-33l12-24M318 251q-23 1-39-10t-50-9l-25 6M288 281q-13-1-29 5t-36 9l-29-7M251 313q-5 24-20 40l-12 33M209 333q-24-8-46 0l-22 8M391 275q19-1 33 7l29-3M405 295q-4 19 3 37l-1 26M433 324q17 1 30 14l15 4"/></g>
+<g stroke="#9cc2d1" stroke-width=".9" opacity=".8"><path d="M255 171q-7 13-22 16l-20 9M224 157q-6-10-17-15l-16-5M272 153q12 0 18-9l10-16M390 154l-8-12-8-17M441 166l10 14 14 3M265 286q-2-12-15-17l-15-3M224 296q-10 16-23 18l-25 1M224 233l-13-14-18-3M171 333l-8-10-19-1M423 281l12-15 15-5M407 335l-12 12-6 15"/></g>
+</g>
+<g fill="none" stroke="#a9e3d8"><circle cx="355" cy="223" r="17" opacity=".64"/><circle cx="355" cy="223" r="6"/><path d="M372 220l53-15h79M215 315l-50 23h-60" opacity=".72"/></g>
+<g fill="#bed8e2" font-family="system-ui,sans-serif" font-size="12" letter-spacing="1.4"><text x="438" y="196">OPTIC DISC</text><text x="76" y="357">VESSEL TREE</text></g>
+</svg>
